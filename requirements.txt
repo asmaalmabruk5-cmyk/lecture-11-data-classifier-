@@ -1,7 +1,4 @@
-streamlit>=1.50
-numpy
-pandas
-matplotlib
-seaborn
+streamlit
 scikit-learn
-tensorflow
+pandas
+numpy
